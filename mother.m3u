@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://github.com/Lorax121/everyday_epg_update/raw/main/data/epg.xml"
+#EXTM3U
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/pervy.png" tvg-id="pervy" group-title="Эфирные",Первый HD
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=S18LD_G9b2BgxLMuDWfQPQ&e=2072222109&scheme=https
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/rossia1.png" tvg-id="rossia1" group-title="Эфирные",Россия 1 HD
@@ -190,3 +190,62 @@ https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
 https://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
 #EXTINF:-1 tvg-logo="https://adindex.ru/files2/photogallery/2020_11/photo2_286493_smotrim2.jpg.jpg" tvg-id="no_epg_cinema" group-title="Кино и сериалы",Смотрим Кино и сериалы
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
+#EXTINF:-1   tvg-logo="https://i.ibb.co/qMMFQqXt/image-55.png" group-title="Мужские",Мото Драйв
+#EXTGRP:Мужские
+http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
+#EXTINF:-1  group-title="Мужские"  tvg-id="liberty-avtogir" ,Liberty Автогир
+http://cdn.iptvcinema.ru/liberty_avto_gir_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1 group-title="Мужские",Авто Плюс
+http://176.113.48.221:8986/133
+#EXTINF:-1 group-title="Мужские",Авто24
+https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
+#EXTINF:-1 group-title="Мужские",АВТО 24
+http://dmitry-tv.ddns.net/hls/CH_AVTO24.m3u8
+#EXTINF:-1 group-title="Мужские",Авто 24
+http://tv.ttk.mx:9031
+#EXTINF:-1 group-title="Мужские",0075.АВТО ПЛЮС
+http://91.205.196.18:8000/play/a026
+#EXTINF:-1 group-title="Мужские",82_Дикая Охота HD
+http://217.113.25.19:6333/play/a03x/index.m3u8
+#EXTINF:-1 group-title="Мужские",Охота и рыбалка
+http://tv.ttk.mx:9034
+#EXTINF:-1  group-title="Мужские"  tvg-id="cineman-musw" ,Cineman Ментовские войны
+http://cdn.iptvcinema.ru/lb0/cineman_mentovskie_vojny/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pBZQdVdM/image-30.png"  group-title="Кино и сериалы",Шеф
+https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7tSd2XYf/image-31.png"  group-title="Кино и сериалы",Первый Отдел
+https://cdn-dvr.ntv.ru/Perviy_otdel/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Mxv7fjsN/image-32.png"  group-title="Кино и сериалы",Невский
+https://cdn-dvr.ntv.ru/Nevskiy/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nsjTTHm2/image-44.png"  group-title="Кино и сериалы",Пёс
+https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/kggBNFF4/image-46.png"  group-title="Кино и сериалы",Балабол
+https://cdn-dvr.ntv.ru/Balabol/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HpNJPkGR/image-47.png"  group-title="Кино и сериалы",Пять минут тишины
+https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/p6gZ2BXn/image-4.png"  group-title="Кино и сериалы",Своя Игра
+https://cdn-dvr.ntv.ru/svoya_igra/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",Легенда
+http://185.229.235.30:8005/udp/225.15.3.55:2345
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",Kino
+http://91.205.196.18:8000/play/a00z
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",Госфильмофонд.Машина времени
+https://www.achotv.com/ver-tv-online/api/proxy.php?url=https%3A%2F%2Fok2.rutvtube.workers.dev%2Flive%2F16936036081336.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",Киноман
+https://hls-stream.tvigle.ru/kinoman_hd/lvl0/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",КВН ТВ
+https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",Русский роман
+http://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",Еврокино
+http://vod.tuva.ru/eurokino/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",Кино ТВ
+http://vod.tuva.ru/kinotv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",НСТ
+http://vod.tuva.ru/nst/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",Fox HD
+https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=OCugMcydanOnf7esmwFZfA&e=2095500964&scheme=https
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",FoxLife HD
+https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=MGMgQWMZm4v_hD1gD4mDJQ&e=2095501009&scheme=https
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",Vesna
+http://88.218.242.237:8001/Romance_HD
