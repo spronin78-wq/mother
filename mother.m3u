@@ -190,9 +190,6 @@ https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
 https://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
 #EXTINF:-1 tvg-logo="https://adindex.ru/files2/photogallery/2020_11/photo2_286493_smotrim2.jpg.jpg" tvg-id="no_epg_cinema" group-title="Кино и сериалы",Смотрим Кино и сериалы
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/qMMFQqXt/image-55.png" group-title="Мужские",Мото Драйв
-#EXTGRP:Мужские
-https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1  group-title="Мужские"  tvg-id="liberty-avtogir" ,Liberty Автогир
 http://cdn.iptvcinema.ru/liberty_avto_gir_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
 #EXTINF:-1 group-title="Мужские",Авто Плюс
@@ -245,6 +242,9 @@ http://vod.tuva.ru/nst/index.m3u8
 https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=OCugMcydanOnf7esmwFZfA&e=2095500964&scheme=https
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",FoxLife HD
 https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=MGMgQWMZm4v_hD1gD4mDJQ&e=2095501009&scheme=https
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",Vesna
+http://88.218.242.237:8001/Romance_HD
+QWMZm4v_hD1gD4mDJQ&e=2095501009&scheme=https
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png"  group-title="Кино и сериалы",Vesna
 http://88.218.242.237:8001/Romance_HD
  group-title="Кино и сериалы",Vesna
